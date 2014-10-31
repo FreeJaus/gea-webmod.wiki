@@ -3,3 +3,4 @@
 *  Addons para Firefox
   * [[Rainbow Color Tools|https://addons.mozilla.org/en-US/firefox/addon/rainbow-color-tools/]]
   * [[ChatZilla|https://addons.mozilla.org/eu/firefox/addon/chatzilla/]]
+  * [[WebRank SEO Toolbar|https://addons.mozilla.org/eu/firefox/addon/webrank-seo-toolbar/]]
