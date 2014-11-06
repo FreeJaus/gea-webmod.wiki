@@ -16,6 +16,8 @@ Welcome to the gea-webmod wiki!
  * Improve coding by removing repeated sentences with regular expression matching
  * Añadir las explicaciones de CreativeCommons y MoveCommons con los "badges", de forma similar a como aparecen el guía en PDF. Animarlos para que no se muestren de entrada, mostrar todos lo badges al hacer click, e ir mostrando la descripción de cada uno conforme se va avanzando.
 
+http://www.librecon.io/situacion/
+
 ## [ToDo] News
 
 * [[https://eu.wordpress.org/]] [[http://colorlib.com/wp/how-to-translate-wordpress-theme/]]
