@@ -32,3 +32,7 @@ Welcome to the gea-webmod wiki!
 * Posibilidad al usuario de ocultar la barra lateral, tanto en la versión de escritorio (que se muestra a la derecha) como en la de dispositivos móviles (que se muestra antes del pie de página)
 
 https://developers.google.com/apps-script/overview
+
+## Hard
+
+http://www.parallella.org/pup/
