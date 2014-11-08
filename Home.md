@@ -32,6 +32,7 @@ http://www.librecon.io/situacion/
   * Adaptar la página principal de las secciones Formación, Investigación y Transferencia para que muestren el calendario en primer lugar, ocupando la posición destinada al slider
   * Reinterpretar el CSS para ajustarlo a la plantilla, alinear todos los elementos, colorearlos y evitar expansiones raras.
 * Posibilidad al usuario de ocultar la barra lateral, tanto en la versión de escritorio (que se muestra a la derecha) como en la de dispositivos móviles (que se muestra antes del pie de página)
+* https://www.digitalocean.com/community/tutorials/how-to-configure-secure-updates-and-installations-in-wordpress-on-ubuntu
 
 https://developers.google.com/apps-script/overview
 
