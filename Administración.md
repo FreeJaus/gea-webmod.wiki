@@ -23,9 +23,11 @@ acceder a la estadisticas desde webmon con usuarios que no sean root
 cómo copiar clave pública -> /etc/ssh/sshd_conf 
 authorized_keys2 en ~/.ssh, 775 carpeta, 600 fichero
 
-cambiar la shell a /sbin/nologin en /etc/passwd 2011/11/09
+cambiar la shell a /sbin/nologin en /etc/passwd 2014/11/09
 
 cada cuenta de usuario pertenece a un grupo distinco
+
+cambiado inverso de 191.ip-5-196-8.eu a ns1.freejaus.com 2014/11/09
 
 listas de distribución
 
