@@ -1,46 +1,11 @@
-Welcome to the gea-webmod wiki!
+El Grupo de Experimentación autónoma WebMod se centra en la adquisición de conocimientos para la prestación de servicios web desde un punto de vista multidisciplinar. Con el propósito de dar cobertura a las necesidades comunicativas y de difusión de FreeJaus como colectivo, y también soporte a los diferentes grupos de trabajo, el horizonte de aplicación de las habilidades adquiridas se enmarca en la disposición de una infraestructura autónoma, autogestionada y autofinanciada. Se pretende documentar el camino recorrido para disponer como resultado de un conjunto de informes que permitan a cualquier organización reproducir los pasos dados.
 
-## [ToDo] Landing page
+El trabajo se organiza en base a cuatro líneas de trabajo principales, que se encuentran a menudo en los muchos lugares comunes:
 
- * favicon.ico
- * Formación|Investigación|Transferencia
-   * Banners
-   * panel-header sizes (top and bottom margin/padding)
- * Footer, aprovechar mejor el espacio
- * Improve responsiveness
- * Browser compatibility
- * Standard tests
- * Multilanguage (es +eu)
-   * Separate content and containers
- * 'Alt' attribute in images
- * Improve coding by removing repeated sentences with regular expression matching
- * Añadir las explicaciones de CreativeCommons y MoveCommons con los "badges", de forma similar a como aparecen el guía en PDF. Animarlos para que no se muestren de entrada, mostrar todos lo badges al hacer click, e ir mostrando la descripción de cada uno conforme se va avanzando.
+* **[[Administración|Administración]]**: selección del hardware necesario para soportar los servicios que se quieren ofrecer, su instalación, configuración y mantenemiento. En esta línea se engloban aspectos como la definición del conjunto de grupos de usuarios, los permisos asociados a los mismos, y la securización del acceso a las diferentes plataformas en función de los anteriores. Como ejemplo de configuración encontramos los servidores de nombres de dominios (DNS) que definen las URL de entrada a los servicios ofrecidos.
 
-http://www.librecon.io/situacion/
+* **[[Gestión|Gestión]]**: conjunto de recursos puestos a disposición de los y las integrantes de los grupos de dinamización, y los procedimientos de uso asociados, para facilitar la publicación y edición de contenidos, y la gestión de los recursos asignados al grupo.
 
-## [ToDo] News
+* **[[Uso|Uso]]**: conjunto de interfaces de acceso y uso para los y las integrantes de FreeJaus (casuales o con vínculación temporal). En esta línea se tratan aspectos como la estética y usabilidad, o la adaptabilidad a diferentes dispositivos y tamaños de pantalla. En relación con las prestación de servicios distribuidos, se definen aspectos como la portabilidad y configurabilidad.
 
-* [[https://eu.wordpress.org/]] [[http://colorlib.com/wp/how-to-translate-wordpress-theme/]]
-* [[http://colorlib.com/sparkling/sample-page/]] [[http://colorlib.com/wp/support/sparkling/]] [[http://premium.wpmudev.org/blog/create-wordpress-child-theme/]]
-* Contribs to [[Sparkling FreeJaus version|https://github.com/FreeJaus/Sparkling]]
-* scrollTop() para el botón que permite bajar directamente a las entradas más populares y a las categorías
-* **Plugin** WP Twitter
-  * Ajuste dinámico del ancho y alto (por defecto sólo acepta medidas en píxeles)
-  * Tipografía
-* **Plugin** My Calendar, integración en panel lateral: 
-  * Mostrarlo en el lateral cuando no se está mostrando en el centro, y viceversa (evitar mostrar dos calendarios en la misma página)
-  * Adaptar la página principal de las secciones Formación, Investigación y Transferencia para que muestren el calendario en primer lugar, ocupando la posición destinada al slider
-  * Reinterpretar el CSS para ajustarlo a la plantilla, alinear todos los elementos, colorearlos y evitar expansiones raras.
-* Posibilidad al usuario de ocultar la barra lateral, tanto en la versión de escritorio (que se muestra a la derecha) como en la de dispositivos móviles (que se muestra antes del pie de página)
-* https://www.digitalocean.com/community/tutorials/how-to-configure-secure-updates-and-installations-in-wordpress-on-ubuntu
-
-https://developers.google.com/apps-script/overview
-
-## Hard
-
-http://www.parallella.org/pup/
-
-## VPS
-
-* http://www.liquidweb.com/kb/how-to-add-a-user-and-grant-root-privileges-on-centos-6-5/
-* https://www.digitalocean.com/community/tutorials/how-to-edit-the-sudoers-file-on-ubuntu-and-centos
+* **[[Análisis|Análisis]]**: obtención de indicadores de tráfico, visitantes, rebote, áreas de interés, procedencia... con el propósito de conocer las fortalezas y debilidades de los servicios ofrecidos. También como fuente real de datos para el estudio de algoritmos de análisis y la implementación de algoritmos heurísticos.
