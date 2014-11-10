@@ -2,6 +2,10 @@
 
 * [[Final Term|http://fedoramagazine.org/final-term-a-new-terminal-emulator-in-development/]]
 
+## Visualización
+
+* [[Gource|https://github.com/acaudwell/Gource]]
+
 ## Navegadores
 
 * Opción 'Inspect element' en el menu contextual que incorporan algunos navegadores
