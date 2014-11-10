@@ -15,6 +15,7 @@
 
 * [[GitHub glossary|https://help.github.com/articles/github-glossary/]]
 * [[Good resources for learning git and GitHub|https://help.github.com/articles/good-resources-for-learning-git-and-github/]]
+* [[GitHub Guides|https://guides.github.com/]]
 * [[Pro Git, Distributed Workflows|http://git-scm.com/book/en/v2/Distributed-Git-Distributed-Workflows]]
 * [[Atlassian, comparing workflows|https://www.atlassian.com/git/tutorials/comparing-workflows]]
 
