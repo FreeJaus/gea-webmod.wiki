@@ -21,7 +21,7 @@
 
 Puesto que por el momento el grupo de trabajo es pequeño, se sigue un [[workflow centralizado|http://git-scm.com/book/en/v2/Distributed-Git-Distributed-Workflows]]. En el capítulo 5 de [[Pro Git|https://progit2.s3.amazonaws.com/en/2014-11-09-19024/progit-en.111.pdf]] se pueden consultar las diferentes situaciones que pueden darse al [[contribuir en un projecto|http://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project]]. En el capítulo 6, se ofrece información muy detallada sobre [[cómo configurar GitHub|http://git-scm.com/book/en/v2/GitHub-Account-Setup-and-Configuration]] y [[cómo contribuir en un proyectos en GitHub|http://git-scm.com/book/en/v2/GitHub-Contributing-to-a-Project]]. Este último aspecto es la versión extendida de [[Fork a repo|https://help.github.com/articles/fork-a-repo/]], y se centra en contribuir en un proyecto del que no somos colaboradores, por lo que no es de aplicación para el workflow seguido dentro de los GEAs, pero sí puede ser de interés para colaboraciones puntuales con otros GEAs a los que no pertenezcamos.
 ## Bibliografia
-
+  * [[CSS tutorial|http://librosweb.es/css/]]
 ## git cheat sheet
 
   * [[Github git cheat sheet|https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf]]
