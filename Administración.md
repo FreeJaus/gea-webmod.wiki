@@ -38,6 +38,8 @@ permisos a la carpeta .ssh 755 600
 permisos a la carpeta de usuario
 añadir claves para hacer commit a github
 
+para intercambiar archivos entre nuestro equipo y el servidor utilizar scp o un repositorio git de enlace
+
 * Administración
   * VPS
     * Acceso y securización (user, shh, chmod...)
