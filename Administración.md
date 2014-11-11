@@ -32,8 +32,11 @@ cambiado inverso de 191.ip-5-196-8.eu a ns1.freejaus.com 2014/11/09
 listas de distribución
 
 cómo gestionar múltiples dominios
-passwd de root?
+passwd de root es diferente, depende del servicio
 
+permisos a la carpeta .ssh 755 600
+permisos a la carpeta de usuario
+añadir claves para hacer commit a github
 
 * Administración
   * VPS
