@@ -1,6 +1,7 @@
 ## GNU/Linux
 
 * [[Final Term|http://fedoramagazine.org/final-term-a-new-terminal-emulator-in-development/]]
+* [[ttysnoop|http://linux.die.net/man/8/ttysnoop]]
 
 ## Visualización
 
