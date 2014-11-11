@@ -40,6 +40,8 @@ añadir claves para hacer commit a github
 
 para intercambiar archivos entre nuestro equipo y el servidor utilizar scp o un repositorio git de enlace
 
+subidos landing y wiki, revisar permisos
+
 * Administración
   * VPS
     * Acceso y securización (user, shh, chmod...)
