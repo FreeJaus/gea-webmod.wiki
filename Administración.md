@@ -55,6 +55,12 @@ authorized_keys2 para root
 hasheador para .htpasswd online
 http://www.htaccesstools.com/htpasswd-generator/
 
+acabo de modificar yum para que al borrar un paquete borre sus dependencias
+modificando el /etc/yum.conf con nano
+clean_requirements_on_remove=1
+
+
+
 * Administración
   * VPS
     * Acceso y securización (user, shh, chmod...)
