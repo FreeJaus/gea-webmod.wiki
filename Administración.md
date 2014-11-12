@@ -52,6 +52,9 @@ todos los dominios gestionados por BIND (ns1.freejaus.com registrado)
 authorized_keys2 para root
 /etc/ssh/sshd_config PermitRootLogin without-password | no | yes
 
+hasheador para .htpasswd online
+http://www.htaccesstools.com/htpasswd-generator/
+
 * Administración
   * VPS
     * Acceso y securización (user, shh, chmod...)
