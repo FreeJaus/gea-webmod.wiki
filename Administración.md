@@ -59,7 +59,9 @@ acabo de modificar yum para que al borrar un paquete borre sus dependencias
 modificando el /etc/yum.conf con nano
 clean_requirements_on_remove=1
 
-
+virtual hosts
+http://myjeeva.com/mapping-multiple-domain-into-single-instance-of-wordpress-installation.html
+hay que arreglar el acceso a través de freejaus.com/news -> crear un virtualhost principal que cargue landing y otro virtualhost para administración?
 
 * Administración
   * VPS
