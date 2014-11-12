@@ -45,6 +45,8 @@ subidos landing y wiki, revisar permisos
 http://www.digwebinterface.com
 http://webchat.freenode.net/
 
+usuarios cambiados de grupo
+
 * Administración
   * VPS
     * Acceso y securización (user, shh, chmod...)
