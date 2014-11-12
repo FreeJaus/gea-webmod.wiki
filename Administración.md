@@ -47,6 +47,8 @@ http://webchat.freenode.net/
 
 usuarios cambiados de grupo
 
+todos los dominios gestionados por BIND (ns1.freejaus.com registrado)
+
 * Administración
   * VPS
     * Acceso y securización (user, shh, chmod...)
