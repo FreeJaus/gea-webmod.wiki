@@ -42,6 +42,9 @@ para intercambiar archivos entre nuestro equipo y el servidor utilizar scp o un 
 
 subidos landing y wiki, revisar permisos
 
+http://www.digwebinterface.com
+http://webchat.freenode.net/
+
 * Administración
   * VPS
     * Acceso y securización (user, shh, chmod...)
