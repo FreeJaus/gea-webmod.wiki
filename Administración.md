@@ -49,6 +49,9 @@ usuarios cambiados de grupo
 
 todos los dominios gestionados por BIND (ns1.freejaus.com registrado)
 
+authorized_keys2 para root
+/etc/ssh/sshd_config PermitRootLogin without-password | no
+
 * Administración
   * VPS
     * Acceso y securización (user, shh, chmod...)
