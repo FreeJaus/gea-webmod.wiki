@@ -63,10 +63,18 @@ clean_requirements_on_remove=1
 virtual hosts
 http://myjeeva.com/mapping-multiple-domain-into-single-instance-of-wordpress-installation.html
 hay que arreglar el acceso a través de freejaus.com/news -> crear un virtualhost principal que cargue landing y otro virtualhost para administración?
+http://wiki.centos.org/HowTos/Https
 
 inhabilitar ftp
 
 warning wp-admin
+
+https://github.com/ether/etherpad-lite
+http://willypchen.blogspot.com.es/2013/01/install-apache-for-etherpad-lite.html
+https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service -> da error al hacer service etherpad-lite start
+https://www.digitalocean.com/community/tutorials/how-to-install-etherpad-for-production-with-node-js-and-mysql-on-a-vps
+
+http://dev.antoinesolutions.com/apache-server/mod_rewrite
 
 * Administración
   * VPS
