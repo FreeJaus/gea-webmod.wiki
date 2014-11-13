@@ -22,6 +22,7 @@ urge acceso a carpetas de otros usuarios chmod -> quitar parámetros de others
 acceder a la estadisticas desde webmon con usuarios que no sean root
 cómo copiar clave pública -> /etc/ssh/sshd_conf 
 authorized_keys2 en ~/.ssh, 775 carpeta, 600 fichero
+confirmar para quitar acceso por contraseña
 
 cambiar la shell a /sbin/nologin en /etc/passwd 2014/11/09
 
