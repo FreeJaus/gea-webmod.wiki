@@ -64,6 +64,8 @@ virtual hosts
 http://myjeeva.com/mapping-multiple-domain-into-single-instance-of-wordpress-installation.html
 hay que arreglar el acceso a través de freejaus.com/news -> crear un virtualhost principal que cargue landing y otro virtualhost para administración?
 
+inhabilitar ftp
+
 * Administración
   * VPS
     * Acceso y securización (user, shh, chmod...)
