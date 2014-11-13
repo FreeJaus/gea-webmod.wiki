@@ -66,6 +66,8 @@ hay que arreglar el acceso a través de freejaus.com/news -> crear un virtualhos
 
 inhabilitar ftp
 
+warning wp-admin
+
 * Administración
   * VPS
     * Acceso y securización (user, shh, chmod...)
