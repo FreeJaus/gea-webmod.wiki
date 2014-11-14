@@ -87,3 +87,4 @@ http://wiki.centos.org/HowTos/Https
 | 2014/11/12 | Añadidos [[VirtualHosts|http://httpd.apache.org/docs/2.2/vhosts/name-based.html]] para gestionar los dominios desde _httpd_ |
 | 2014/11/13 | Añadido [[etherpad-lite|https://github.com/ether/etherpad-lite]] en `pad.freejaus.*` |
 | 2014/11/14 | Instalado paquete `bash-completion` |
+| 2014/11/14 | Retirado temporalment `php-*5.3*` de `CentOS-Base.repo` en `/etc/yum.repos.d` para instalar `php-ldap`, dependencia de [[Dolibarr|http://www.dolibarr.es/]] |
