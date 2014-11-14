@@ -86,3 +86,4 @@ http://wiki.centos.org/HowTos/Https
 | 2014/11/12 | Modificada la configuración de yum para que al borrar un paquete elimine también las dependencias (modificado `clean_requirements_on_remove=1` en `/etc/yum.conf` |
 | 2014/11/12 | Añadidos [[VirtualHosts|http://httpd.apache.org/docs/2.2/vhosts/name-based.html]] para gestionar los dominios desde _httpd_ |
 | 2014/11/13 | Añadido [[etherpad-lite|https://github.com/ether/etherpad-lite]] en `pad.freejaus.*` |
+| 2014/11/14 | Instalado paquete `bash-completion` |
