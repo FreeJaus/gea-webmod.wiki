@@ -56,6 +56,10 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 * Las passwd de root no es la misma para todos los servicios
 * Para intercambiar archivos entre el equipo y el VPS utilizar [[SFTP|http://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol]] ([[FileZilla|https://filezilla-project.org/]] lo soporta) o directamente el comando [[SCP|http://en.wikipedia.org/wiki/Secure_copy]]. También podemos utilizar un repositorio git como enlace (léase GitHub).
 * Para poder hacer git push desde el VPS, generar un par de claves en el servidor y añadir la pública a GitHub. Si hemos configurado también acceso _ssh_ al VPS, tendremos en `~/.ssh/` una privada y dos públicas.
+* Instalación Dolibarr
+  * `Create dolibarr web server config link from /etc/dolibarr/apache.conf to /etc/httpd/conf.d/dolibarr.conf`
+  * `Create document directory /var/lib/dolibarr/documents` and `set permission to apache:apache on /var/lib/dolibarr`
+  * `Dolibarr files are now installed (into /usr/share/dolibarr)`
 
 ### Gestión de múltiples dominios: BIND y Apache
 
