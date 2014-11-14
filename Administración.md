@@ -1,91 +1,88 @@
-5.196.8.191
-vps112366.ovh.net
-ftp 21
-ssh 22
-stmp 25
-named 53
-web 80
-pop3 110
-imap 143
-webmin 10000
+## Contacto
 
-usuarios admin creados 2014/11/06
+| [[vps112366.ovh.net|http://vps112366.ovh.net]] | ftp | ssh | stmp | named | web | pop3 | imap | webmind |
+|---|-----|-----|------|-------|-----|------|------|---------|
+| `5.196.8.191` | 21  | 22  | 25   | 53    | 80  | 110  | 143  | 10000   |
 
-el webmin tiene para firmar certificadosm añadir autoridades
-cacert no para http
-tiene nids, prefiero iptables
+Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <mensaje>` se muestra un mensaje en la shell de todos los usuarios que estén conectados. Para una mejor comunicación, también utilizamos el canal #freejaus de [[freenode|https://freenode.net/]]. Se puede acceder a través de su [[cliente web|http://webchat.freenode.net/]]
 
-securizado acceso con shh, quitando acceso root 2014/11/07
-como verificar si el destino es nuestro server
-urge acceso a carpetas de otros usuarios chmod -> quitar parámetros de others
+## Todo
 
-acceder a la estadisticas desde webmon con usuarios que no sean root
-cómo copiar clave pública -> /etc/ssh/sshd_conf 
-authorized_keys2 en ~/.ssh, 775 carpeta, 600 fichero
-confirmar para quitar acceso por contraseña
+### Individuales
 
-cambiar la shell a /sbin/nologin en /etc/passwd 2014/11/09
+* Confirmar configuración SSH para quitar acceso por contraseña [BU]
 
-cada cuenta de usuario pertenece a un grupo distinco
+### Colectivas
 
-cambiado inverso de 191.ip-5-196-8.eu a ns1.freejaus.com 2014/11/09
+* Cuentas de correo
+* Listas de distribución
+* Gestión de pedidos conjuntos (pads + cont?)
+* Gestión de contabilidad (en .org)
+* Formularios inscripción socios (en .org)
+* LaTeX para formularios y secretaría
+* Instalar `etherpad-lite` como servicio: 
+[[1|http://willypchen.blogspot.com.es/2013/01/install-apache-for-etherpad-lite.html]]
+[[2|https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service]]
+[[3|https://www.digitalocean.com/community/tutorials/how-to-install-etherpad-for-production-with-node-js-and-mysql-on-a-vps]]
+* [[mod_rewrite|http://dev.antoinesolutions.com/apache-server/mod_rewrite]]
+* Copias de seguridad
+* Quitar acceso por contraseña, después de confirmar BUNJ
+* Inhabilitar _ftp_:21
+* Warnings
+  * wp-admin `/var/log/messages`
+  * VirtualHosts arranque _httpd_
+* ?Cambiar la shell a `/sbin/nologin` en `/etc/passwd`
 
-listas de distribución
+* Revisar permisos
+  * `/home/ovh/www`
+  * `/home/etherpad-lite/www`
 
-cómo gestionar múltiples dominios
-passwd de root es diferente, depende del servicio
+### Viernes tarde
 
-permisos a la carpeta .ssh 755 600
-permisos a la carpeta de usuario
-añadir claves para hacer commit a github
+* NIDS e iptables
+* Certificados
+  * No tenemos certificado emitido por una CA
+  * webmin permite firmar certificados, añadir autoridades, etc.
+  * http://www.cacert.org/
+  * Conocemos el hash para comprobar si el destino es el VPS
 
-para intercambiar archivos entre nuestro equipo y el servidor utilizar scp o un repositorio git de enlace
+## Notes
 
-subidos landing y wiki, revisar permisos
+* [[How to add a user and grant root privileges|http://www.liquidweb.com/kb/how-to-add-a-user-and-grant-root-privileges-on-centos-6-5/]]
+* [[How to edit the sudoers file|https://www.digitalocean.com/community/tutorials/how-to-edit-the-sudoers-file-on-ubuntu-and-centos]]
+* Cambiar posibilidades de acceso root: opción `PermitRootLogin` en `/etc/ssh/sshd_config`, `without-password` o `no` o `yes`
+* Para acceder por _ssh_:22, añadir clave pública a `authorized_keys2` [600] en `~/.ssh` [775]
+* Para evitar que otros usuarios accedan a la ~ del nuestro: chmod y quitar parámetros de others y, opcionalmente, group
+* Las passwd de root no es la misma para todos los servicios
+* Para intercambiar archivos entre el equipo y el VPS utilizar [[SFTP|http://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol]] ([[FileZilla|https://filezilla-project.org/]] lo soporta) o directamente el comando [[SCP|http://en.wikipedia.org/wiki/Secure_copy]]. También podemos utilizar un repositorio git como enlace (léase GitHub).
+* Para poder hacer git push desde el VPS, generar un par de claves en el servidor y añadir la pública a GitHub. Si hemos configurado también acceso _ssh_ al VPS, tendremos en `~/.ssh/` una privada y dos públicas.
+
+### Gestión de múltiples dominios: BIND y Apache
+
+Para obtener el conjunto de subdominios, redirecciones y reescrituras [[buscadas|https://github.com/FreeJaus/freejaus.github.io/wiki]], la gestión de los seis dominios que actualmente están contratados se reparte entre los servicios _named_ y _httpd_
 
 http://www.digwebinterface.com
-http://webchat.freenode.net/
 
-usuarios cambiados de grupo
-
-todos los dominios gestionados por BIND (ns1.freejaus.com registrado)
-
-authorized_keys2 para root
-/etc/ssh/sshd_config PermitRootLogin without-password | no | yes
-
-hasheador para .htpasswd online
-http://www.htaccesstools.com/htpasswd-generator/
-
-acabo de modificar yum para que al borrar un paquete borre sus dependencias
-modificando el /etc/yum.conf con nano
-clean_requirements_on_remove=1
+sobre la configuración de BIND
+sobre los virtualhosts
 
 virtual hosts
 http://myjeeva.com/mapping-multiple-domain-into-single-instance-of-wordpress-installation.html
 hay que arreglar el acceso a través de freejaus.com/news -> crear un virtualhost principal que cargue landing y otro virtualhost para administración?
 http://wiki.centos.org/HowTos/Https
 
-inhabilitar ftp
-
-warning wp-admin
-
-https://github.com/ether/etherpad-lite
-http://willypchen.blogspot.com.es/2013/01/install-apache-for-etherpad-lite.html
-https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service -> da error al hacer service etherpad-lite start
-https://www.digitalocean.com/community/tutorials/how-to-install-etherpad-for-production-with-node-js-and-mysql-on-a-vps
-
-http://dev.antoinesolutions.com/apache-server/mod_rewrite
-
-* Administración
-  * VPS
-    * Acceso y securización (user, shh, chmod...)
-    * Dominios, subdominios y redirecciones (DNS, .htaccess, BIND...)
-
-## Hard
-
-http://www.parallella.org/pup/
-
-## Enlaces
-
-* http://www.liquidweb.com/kb/how-to-add-a-user-and-grant-root-privileges-on-centos-6-5/
-* https://www.digitalocean.com/community/tutorials/how-to-edit-the-sudoers-file-on-ubuntu-and-centos
+##Log
+| Fecha | Descripción |
+|---|---|
+| 2014/11/06 | usuarios admin creados |
+| 2014/11/07 | securizado acceso con shh, quitando acceso root |
+| 2014/11/09 | cambiado inverso de `191.ip-5-196-8.eu` a `ns1.freejaus.com` |
+| 2014/11/10 | creado grupo sudoers en lugar de USERALIAS y movidas las cuentas |
+| 2014/11/11 | registrado `ns1.freejaus.com` |
+| 2014/11/11 | todos los dominios gestionados mediante [[zonas|https://www.centos.org/docs/5/html/Deployment_Guide-en-US/s1-bind-zone.html]] en [[BIND|http://www.isc.org/downloads/bind/]] (servicio _named_ :53) |
+| 2014/11/11 | añadidos todos los dominios al servidor DNS secundario `sdns2.ovh.net` |
+| 2014/11/11 | apuntados todos los dominios (`,com`, `.es`, `.eu`, `.net`, `.info`, `.org`) a `ns1` y `sdns2`
+| 2014/11/11 | Hasheada pass con [[htpasswd-generator|http://www.htaccesstools.com/htpasswd-generator/]] y añadida para acceso a monitorización |
+| 2014/11/12 | Modificada la configuración de yum para que al borrar un paquete elimine también las dependencias (modificado `clean_requirements_on_remove=1` en `/etc/yum.conf` |
+| 2014/11/12 | Añadidos [[VirtualHosts|http://httpd.apache.org/docs/2.2/vhosts/name-based.html]] para gestionar los dominios desde _httpd_ |
+| 2014/11/13 | Añadido [[etherpad-lite|https://github.com/ether/etherpad-lite]] en `pad.freejaus.*` |
