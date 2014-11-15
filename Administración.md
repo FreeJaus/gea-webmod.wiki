@@ -17,7 +17,7 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 * Cuentas de correo
 * Listas de distribución
 * Gestión de pedidos conjuntos (pads + cont?)
-* Gestión de contabilidad (en .org)
+* Gestión de contabilidad (pasar a .org)
 * Formularios inscripción socios (en .org)
 * LaTeX para formularios y secretaría
 * Instalar `etherpad-lite` como servicio: 
@@ -56,10 +56,7 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 * Las passwd de root no es la misma para todos los servicios
 * Para intercambiar archivos entre el equipo y el VPS utilizar [[SFTP|http://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol]] ([[FileZilla|https://filezilla-project.org/]] lo soporta) o directamente el comando [[SCP|http://en.wikipedia.org/wiki/Secure_copy]]. También podemos utilizar un repositorio git como enlace (léase GitHub).
 * Para poder hacer git push desde el VPS, generar un par de claves en el servidor y añadir la pública a GitHub. Si hemos configurado también acceso _ssh_ al VPS, tendremos en `~/.ssh/` una privada y dos públicas.
-* Instalación Dolibarr
-  * `Create dolibarr web server config link from /etc/dolibarr/apache.conf to /etc/httpd/conf.d/dolibarr.conf`
-  * `Create document directory /var/lib/dolibarr/documents` and `set permission to apache:apache on /var/lib/dolibarr`
-  * `Dolibarr files are now installed (into /usr/share/dolibarr)`
+* Para la instalación de Dolibarr utilizar el formato `.zip` o `.tgz` en lugar del rpm.
 
 ### Gestión de múltiples dominios: BIND y Apache
 
@@ -91,4 +88,5 @@ http://wiki.centos.org/HowTos/Https
 | 2014/11/12 | Añadidos [[VirtualHosts|http://httpd.apache.org/docs/2.2/vhosts/name-based.html]] para gestionar los dominios desde _httpd_ |
 | 2014/11/13 | Añadido [[etherpad-lite|https://github.com/ether/etherpad-lite]] en `pad.freejaus.*` |
 | 2014/11/14 | Instalado paquete `bash-completion` |
-| 2014/11/14 | Retirado temporalment `php-*5.3*` de `CentOS-Base.repo` en `/etc/yum.repos.d` para instalar `php-ldap`, dependencia de [[Dolibarr|http://www.dolibarr.es/]] |
+| 2014/11/14 | Retirado temporalmente `php-*5.3*` de `CentOS-Base.repo` en `/etc/yum.repos.d` para instalar `php-ldap`, dependencia de [[Dolibarr|http://www.dolibarr.es/]] |
+| 2014/11/15 | Instalado Dolibarr en `core.freejaus.com` |
