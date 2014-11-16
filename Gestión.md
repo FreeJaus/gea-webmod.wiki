@@ -5,6 +5,8 @@
   * E-mail
   * CIF
 * Traducción a [[Euskera|https://www.transifex.com/projects/p/dolibarr/translate/#eu_ES]]
+* Definir estructura de grupos y usuarios, previo debate en asamblea
+* Definir procedimientos y tareas
 
 ## WordPress
 
