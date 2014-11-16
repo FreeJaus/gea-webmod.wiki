@@ -17,7 +17,6 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 * Cuentas de correo
 * Listas de distribución
 * Gestión de pedidos conjuntos (pads + cont?)
-* Gestión de contabilidad (pasar a .org)
 * Formularios inscripción socios (en .org)
 * LaTeX para formularios y secretaría
 * Instalar `etherpad-lite` como servicio: 
@@ -91,3 +90,5 @@ http://wiki.centos.org/HowTos/Https
 | 2014/11/14 | Retirado temporalmente `php-*5.3*` de `CentOS-Base.repo` en `/etc/yum.repos.d` para instalar `php-ldap`, dependencia de [[Dolibarr|http://www.dolibarr.es/]] |
 | 2014/11/15 | Instalado Dolibarr en `core.freejaus.com` |
 | 2014/11/16 | Después de probarlo, movido Dolibarr a `kude.freejaus.org` |
+| 2014/11/16 | Añadidos usuarios base a Dolibarr (Presidencia, Secretaría, Tesorería, Vocalía y Cooperación) |
+| 2014/11/16 | Añadida contabilidad correspondiente a PARTYHARD14 |
