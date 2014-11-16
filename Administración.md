@@ -90,3 +90,4 @@ http://wiki.centos.org/HowTos/Https
 | 2014/11/14 | Instalado paquete `bash-completion` |
 | 2014/11/14 | Retirado temporalmente `php-*5.3*` de `CentOS-Base.repo` en `/etc/yum.repos.d` para instalar `php-ldap`, dependencia de [[Dolibarr|http://www.dolibarr.es/]] |
 | 2014/11/15 | Instalado Dolibarr en `core.freejaus.com` |
+| 2014/11/16 | Después de probarlo, movido Dolibarr a `kude.freejaus.org` |
