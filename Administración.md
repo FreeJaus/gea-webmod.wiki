@@ -91,3 +91,4 @@ http://wiki.centos.org/HowTos/Https
 | 2014/11/16 | Añadidos usuarios base a `Dolibarr` (Presidencia, Secretaría, Tesorería, Vocalía y Cooperación) |
 | 2014/11/16 | Añadida contabilidad correspondiente a PARTYHARD14 |
 | 2014/11/17 | Reinstalado `etherpad-lite` como servicio |
+| 2014/11/17 | Añadido alias startservices='service webmin start && service etherpad-lite start' |
