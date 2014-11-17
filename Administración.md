@@ -23,6 +23,7 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 [[1|http://willypchen.blogspot.com.es/2013/01/install-apache-for-etherpad-lite.html]]
 [[2|https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service]]
 [[3|https://www.digitalocean.com/community/tutorials/how-to-install-etherpad-for-production-with-node-js-and-mysql-on-a-vps]]
+* Configurar SSL para etherpad
 * [[mod_rewrite|http://dev.antoinesolutions.com/apache-server/mod_rewrite]]
 * Copias de seguridad
 * Quitar acceso por contraseña, después de confirmar BUNJ
