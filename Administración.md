@@ -19,7 +19,6 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 * Gestión de pedidos conjuntos (pads + cont?)
 * Formularios inscripción socios (en .org)
 * LaTeX para formularios y secretaría
-* Configurar SSL para etherpad
 * [[mod_rewrite|http://dev.antoinesolutions.com/apache-server/mod_rewrite]]
 * Copias de seguridad
 * Quitar acceso por contraseña, después de confirmar BUNJ
@@ -35,6 +34,7 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 
 ### Viernes tarde
 
+* Configurar SSL para etherpad
 * NIDS e iptables
 * Certificados
   * No tenemos certificado emitido por una CA
