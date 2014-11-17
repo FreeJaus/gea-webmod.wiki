@@ -19,10 +19,6 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 * Gestión de pedidos conjuntos (pads + cont?)
 * Formularios inscripción socios (en .org)
 * LaTeX para formularios y secretaría
-* Instalar `etherpad-lite` como servicio: 
-[[1|http://willypchen.blogspot.com.es/2013/01/install-apache-for-etherpad-lite.html]]
-[[2|https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service]]
-[[3|https://www.digitalocean.com/community/tutorials/how-to-install-etherpad-for-production-with-node-js-and-mysql-on-a-vps]]
 * Configurar SSL para etherpad
 * [[mod_rewrite|http://dev.antoinesolutions.com/apache-server/mod_rewrite]]
 * Copias de seguridad
@@ -57,6 +53,7 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 * Para intercambiar archivos entre el equipo y el VPS utilizar [[SFTP|http://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol]] ([[FileZilla|https://filezilla-project.org/]] lo soporta) o directamente el comando [[SCP|http://en.wikipedia.org/wiki/Secure_copy]]. También podemos utilizar un repositorio git como enlace (léase GitHub).
 * Para poder hacer git push desde el VPS, generar un par de claves en el servidor y añadir la pública a GitHub. Si hemos configurado también acceso _ssh_ al VPS, tendremos en `~/.ssh/` una privada y dos públicas.
 * Para la instalación de Dolibarr utilizar el formato `.zip` o `.tgz` en lugar del `.rpm`.
+* [[Instalar|https://www.digitalocean.com/community/tutorials/how-to-install-etherpad-for-production-with-node-js-and-mysql-on-a-vps]] `etherpad-lite` como [[servicio|https://github.com/ether/etherpad-lite/wiki/How-to-deploy-Etherpad-Lite-as-a-service]]
 
 ### Gestión de múltiples dominios: BIND y Apache
 
@@ -78,7 +75,7 @@ http://wiki.centos.org/HowTos/Https
 | 2014/11/06 | usuarios admin creados |
 | 2014/11/07 | securizado acceso con shh, quitando acceso root |
 | 2014/11/09 | cambiado inverso de `191.ip-5-196-8.eu` a `ns1.freejaus.com` |
-| 2014/11/10 | creado grupo sudoers en lugar de USERALIAS y movidas las cuentas |
+| 2014/11/10 | creado grupo sudoers en lugar de `USERALIAS` y movidas las cuentas |
 | 2014/11/11 | registrado `ns1.freejaus.com` |
 | 2014/11/11 | todos los dominios gestionados mediante [[zonas|https://www.centos.org/docs/5/html/Deployment_Guide-en-US/s1-bind-zone.html]] en [[BIND|http://www.isc.org/downloads/bind/]] (servicio _named_ :53) |
 | 2014/11/11 | añadidos todos los dominios al servidor DNS secundario `sdns2.ovh.net` |
@@ -89,7 +86,8 @@ http://wiki.centos.org/HowTos/Https
 | 2014/11/13 | Añadido [[etherpad-lite|https://github.com/ether/etherpad-lite]] en `pad.freejaus.*` |
 | 2014/11/14 | Instalado paquete `bash-completion` |
 | 2014/11/14 | Retirado temporalmente `php-*5.3*` de `CentOS-Base.repo` en `/etc/yum.repos.d` para instalar `php-ldap`, dependencia de [[Dolibarr|http://www.dolibarr.es/]] |
-| 2014/11/15 | Instalado Dolibarr en `core.freejaus.com` |
-| 2014/11/16 | Después de probarlo, movido Dolibarr a `kude.freejaus.org` |
-| 2014/11/16 | Añadidos usuarios base a Dolibarr (Presidencia, Secretaría, Tesorería, Vocalía y Cooperación) |
+| 2014/11/15 | Añadido `Dolibarr` en `core.freejaus.com` |
+| 2014/11/16 | Después de probarlo, movido `Dolibarr` a `kude.freejaus.org` |
+| 2014/11/16 | Añadidos usuarios base a `Dolibarr` (Presidencia, Secretaría, Tesorería, Vocalía y Cooperación) |
 | 2014/11/16 | Añadida contabilidad correspondiente a PARTYHARD14 |
+| 2014/11/17 | Reinstalado `etherpad-lite` como servicio |
