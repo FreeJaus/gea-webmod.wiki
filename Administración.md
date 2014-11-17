@@ -37,9 +37,8 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 * Configurar SSL para etherpad
 * NIDS e iptables
   * Squid Proxy Server SSL/TLS MITM traffic redirection iptables rules:
-
-  * ADD: iptables -t NAT -A OUTPUT -p tcp -m owner --uid-owner 23 --destination port 443 -j REDIRECT --to-port 6666
-  * DELETE: iptables -t NAT -D OUTPUT -p tcp -m owner --uid-owner 23 --destination port 443 -j REDIRECT --to-port 6666
+    * ADD: iptables -t NAT -A OUTPUT -p tcp -m owner --uid-owner 23 --destination port 443 -j REDIRECT --to-port 6666
+    * DELETE: iptables -t NAT -D OUTPUT -p tcp -m owner --uid-owner 23 --destination port 443 -j REDIRECT --to-port 6666
 * Certificados
   * No tenemos certificado emitido por una CA
   * webmin permite firmar certificados, añadir autoridades, etc.
