@@ -34,10 +34,13 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 
 ### Viernes tarde
 
-* Configurar SSL para etherpad
+* Etherpad
+  * Configurar SSL
+  * [[ep_linkify|https://nodejsmodules.org/pkg/ep_linkify]]
+  * [[ep_sociallinks|https://nodejsmodules.org/pkg/ep_sociallinks]]
 * Integración de usuarios
   * NEWS: mysql propia, usuario propio
-  * PAD: mysql propia, usuario propio ([[Etherpad-lite HTTP-API|https://github.com/ether/etherpad-lite/wiki/HTTP-API]])
+  * PAD: mysql propia, usuario propio ([[Etherpad-lite HTTP-API|https://github.com/ether/etherpad-lite/wiki/HTTP-API]], [[ep_github|https://nodejsmodules.org/pkg/ep_github]])
   * WIKI: texto propia
   * FORJA: GitHub propia
   * KUDE: mysql propia, usuario propio
