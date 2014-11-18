@@ -35,10 +35,16 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 ### Viernes tarde
 
 * Configurar SSL para etherpad
+* Integración de usuarios
+  * NEWS: mysql propia, usuario propio
+  * PAD: mysql propia, usuario propio ([[Etherpad-lite HTTP-API|https://github.com/ether/etherpad-lite/wiki/HTTP-API]])
+  * WIKI: texto propia
+  * FORJA: GitHub propia
+  * KUDE: mysql propia, usuario propio
 * NIDS e iptables
-  * Squid Proxy Server SSL/TLS MITM traffic redirection iptables rules:
-    * ADD: iptables -t NAT -A OUTPUT -p tcp -m owner --uid-owner 23 --destination port 443 -j REDIRECT --to-port 6666
-    * DELETE: iptables -t NAT -D OUTPUT -p tcp -m owner --uid-owner 23 --destination port 443 -j REDIRECT --to-port 6666
+  * [[Squid Proxy Server|http://www.squid-cache.org/]] SSL/TLS MITM traffic redirection `iptables` rules:
+    * ADD: `iptables -t NAT -A OUTPUT -p tcp -m owner --uid-owner 23 --destination port 443 -j REDIRECT --to-port 6666`
+    * DELETE: `iptables -t NAT -D OUTPUT -p tcp -m owner --uid-owner 23 --destination port 443 -j REDIRECT --to-port 6666`
 * Certificados
   * No tenemos certificado emitido por una CA
   * webmin permite firmar certificados, añadir autoridades, etc.
