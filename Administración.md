@@ -20,6 +20,8 @@ Para ver si hay alguien conectado se puede utilizar el comando `w`. Con `wall <m
 * Formularios inscripción socios (en .org)
 * LaTeX para formularios y secretaría
 * [[mod_rewrite|http://dev.antoinesolutions.com/apache-server/mod_rewrite]]
+  * [[Bastionado de un servidor web Apache (I)|http://www.securityartwork.es/2012/02/22/bastionado-de-un-servidor-web-apache-i/]]
+  * [[Bastionado de un servidor web Apache (II)|http://www.securityartwork.es/2012/04/11/bastionado-de-un-servidor-web-apache-ii/]]
 * Copias de seguridad
 * Quitar acceso por contraseña, después de confirmar BUNJ
 * Inhabilitar _ftp_:21
