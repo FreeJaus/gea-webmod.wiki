@@ -1,4 +1,4 @@
-
+http://bootswatch.com
 
 * Diseño
 NOTA: para facilitar la disposición de un diseño homogéneo en todos los espacios, se utilizan plantillas basadas en [Bootstrap](http://getbootstrap.com), dada su extensión y facilidad de uso.
