@@ -1,3 +1,7 @@
+- Glances http://glances.readthedocs.org/en/latest/glances-doc.html#csv
+- https://influxdb.com/
+- http://grafana.org/
+
 ## GNU/Linux
 
 * [[Final Term|http://fedoramagazine.org/final-term-a-new-terminal-emulator-in-development/]]
