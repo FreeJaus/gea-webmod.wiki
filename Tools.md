@@ -1,6 +1,7 @@
 - Glances http://glances.readthedocs.org/en/latest/glances-doc.html#csv
 - https://influxdb.com/
 - http://grafana.org/
+- https://blog.raintank.io/democratize-metrics-sounds-interesting-but-what-does-it-mean/
 
 ## GNU/Linux
 
